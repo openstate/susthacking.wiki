@@ -1,7 +1,7 @@
-# De Hacking for Sustainability Challenge
 
-Introtekstje
-Link naar hackingforsustainability.nl
+- Introtekstje over de challenge
+- Link naar hackingforsustainability.nl
+- Link naar de apps uit vorie editie
 
 # Data
 
